@@ -414,7 +414,7 @@ timeline
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🧭 Product
 - [Vision](docs/vision.md)
@@ -423,13 +423,22 @@ timeline
 - [How It Works](docs/how-it-works.md)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🤝 Partnership
 - [BFSI Partnership Model](docs/bfsi-partnership.md)
 - [Compliance Posture](docs/compliance-posture.md)
 - [Why Now](docs/why-now.md)
 - [FAQ](docs/faq.md)
+
+</td>
+<td width="33%" valign="top">
+
+### 🗺️ Diagrams
+- [Architecture](docs/architecture.md)
+- [Data Flow](docs/data-flow.md)
+- [Deployment](docs/deployment.md)
+- [Tech Stack](docs/tech-stack.md)
 
 </td>
 </tr>

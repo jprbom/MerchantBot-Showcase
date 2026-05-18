@@ -1,0 +1,19 @@
+MerchantBot
+Copyright (c) 2026 Prashant Jagtap
+
+This public showcase repository contains diagrams, documentation, and brand
+material for the MerchantBot project. The MerchantBot engineering source code,
+internal documents, and proprietary algorithms live in a separate private
+repository and are NOT distributed here.
+
+This product includes references to software developed by:
+- The Python Software Foundation (https://www.python.org/)
+- The Apache Software Foundation (https://www.apache.org/)
+- The Rust Project (https://www.rust-lang.org/)
+- The OCaml community (https://ocaml.org/)
+- The Go Authors (https://go.dev/)
+
+Trademark notices:
+- MerchantBot and the MerchantBot logo are trademarks of Prashant Jagtap.
+- Other product, service, and exchange names referenced are the property of
+  their respective owners.
